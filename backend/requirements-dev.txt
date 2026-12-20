@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest
+httpx2
+ipykernel
+bandit>=1.8,<2
+locust>=2.32,<3
+pip-audit>=2.7,<3
+pytest-cov>=6,<8
